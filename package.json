@@ -1,0 +1,10 @@
+{
+  "name": "restaurante-escolar",
+  "version": "0.1.0",
+  "description": "Site simples de restaurante para trabalho escolar",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Clarissa",
+  "license": "MIT"
+}
